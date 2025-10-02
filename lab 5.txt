@@ -1,0 +1,22 @@
+def reverse_list(lst):
+    return lst[::-1]
+
+def list_sort(lst):
+    return sorted(lst, key=abs, reverse=True)
+
+def change(lst):
+    if len(lst) < 2:
+        raise ValueError("Тізімде кемінде 2 элемент болуы керек")
+    lst[0], lst[-1] = lst[-1], lst[0]
+    return lst
+
+bastapky_tizim = [3, -7, 1, -2, 9]
+
+kaitaryp_tizim = reverse_list(bastapky_tizim)
+print("Кері тізім:", kaitaryp_tizim)
+
+sort_tizim = list_sort(bastapky_tizim)
+print("Абсолюттік мәні бойынша кему ретімен сұрыпталған тізім:", sort_tizim)
+
+austyrgan_tizim = change(bastapky_tizim.copy())
+print("Бірінші мен соңғы элементтері ауыстырылған тізім:", austyrgan_tizim)
